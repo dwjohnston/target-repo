@@ -5,6 +5,24 @@
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
 	"image": "mcr.microsoft.com/devcontainers/base:alpine3.23",
 
+	// Which folders end up in the container? Pick one:
+	//
+	// 1. Only one repo in the container (current default)
+	//    Nothing to configure: VS Code mounts this repo at /workspaces/<repo>.
+	//
+	// 2. Mount a workspace
+	//    Mount a specific folder (or a .code-workspace file's folders) instead, via
+	//    "workspaceMount" and "workspaceFolder".
+	//
+	// 3. Mount the parent folder
+	//    Lets sibling repos be opened side by side:
+	//    "workspaceMount": "source=${localWorkspaceFolder}/..,target=/workspaces,type=bind",
+	//    "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}"
+	//
+	// 4. Meta repo
+	//    A separate meta-repo generates a compose file that mounts several repos
+	//    into one container. Use it instead of configuring mounts here.
+
 	// Extensions installed automatically in the container.
 	"customizations": {
 		"vscode": {
