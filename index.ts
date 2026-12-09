@@ -1,5 +1,5 @@
 console.log("Hello via Bun!");
 
 
-console.log("zzzzzzsdhsajsjsjjssjj")
+console.log("bbbb")
 
